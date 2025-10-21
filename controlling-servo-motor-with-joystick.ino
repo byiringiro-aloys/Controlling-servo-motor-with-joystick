@@ -16,7 +16,7 @@ void setup() {
 
   // Servo setup
   gateServo.attach(SERVO_PIN);
-  gateServo.write(0); // initial position
+  gateServo.write(0);
 
   Serial.begin(9600);
   Serial.println("🕹️ Servo Joystick Control Initialized...");
@@ -31,5 +31,5 @@ void loop() {
   int servoPos = map(joystickX, 0, 1023, 0, 180);
   gateServo.write(servoPos);
 
-  delay(50); // small delay for smooth movement
+  delay(40); 
 }
